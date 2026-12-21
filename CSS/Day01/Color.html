@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Color Formats</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: black;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .box {
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        /* 1. Color Name */
+        .color-name {
+            background-color: red;
+            color: white;
+        }
+
+        /* 2. HEX */
+        .hex {
+            background-color: #3498db;
+            color: white;
+        }
+
+        /* 3. RGB */
+        .rgb {
+            background-color: rgb(46, 204, 113);
+            color: black;
+        }
+
+        /* 4. RGBA */
+        .rgba {
+            background-color: rgba(231, 76, 60, 0.5);
+            color: black;
+        }
+
+        /* 5. HSL */
+        .hsl {
+            background-color: hsl(280, 59%, 19%);
+            color: white;
+        }
+
+        /* 6. HSLA */
+        .hsla {
+            background-color: hsla(200, 80%, 50%, 0.2);
+            color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Color Formats</h1>
+
+    <div class="container">
+
+        <div class="box color-name">
+            <h2>1. Color Name</h2>
+            <p>background-color: red;</p>
+            <p>Uses predefined color names.</p>
+        </div>
+
+        <div class="box hex">
+            <h2>2. HEX</h2>
+            <p>background-color: #3498db;</p>
+            <p>Uses hexadecimal values.</p>
+        </div>
+
+        <div class="box rgb">
+            <h2>3. RGB</h2>
+            <p>background-color: rgb(46, 204, 113);</p>
+            <p>Red, Green and Blue.</p>
+        </div>
+
+        <div class="box rgba">
+            <h2>4. RGBA</h2>
+            <p>background-color: rgba(231, 76, 60, 0.5);</p>
+            <p>RGB + Alpha (Transparency).</p>
+        </div>
+
+        <div class="box hsl">
+            <h2>5. HSL</h2>
+            <p>background-color: hsl(280, 70%, 50%);</p>
+            <p>Hue, Saturation and Lightness.</p>
+        </div>
+
+        <div class="box hsla">
+            <h2>6. HSLA</h2>
+            <p>background-color: hsla(200, 80%, 50%, 0.5);</p>
+            <p>HSL + Alpha (Transparency).</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

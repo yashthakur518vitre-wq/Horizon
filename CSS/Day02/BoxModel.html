@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Box Model</title>
+
+    <style>
+
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f4f8;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .main-container {
+            background-color: white;
+            padding: 25px;
+            border: 2px solid black;
+            margin: 20px auto;
+            max-width: 700px;
+        }
+
+        /* OUTER BOX */
+        .box {
+            background-color: lightblue;
+
+            /* CONTENT */
+            width: 250px;
+            height: 120px;
+
+            /* PADDING */
+            padding: 25px;
+
+            /* BORDER */
+            border: 8px solid blue;
+
+            /* MARGIN */
+            margin: 40px auto;
+
+            text-align: center;
+        }
+
+        /* CONTENT AREA */
+        .content {
+            background-color: yellow;
+            width: 100%;
+            height: 100%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* BOX SIZING EXAMPLE */
+        .sizing-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .sizing-box {
+            width: 200px;
+            height: 150px;
+            padding: 20px;
+            border: 10px solid green;
+            background-color: lightgreen;
+            text-align: center;
+        }
+
+        .content-box {
+            box-sizing: content-box;
+        }
+
+        .border-box {
+            box-sizing: border-box;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model Demonstration</h1>
+
+    <div class="main-container">
+
+        <h2>1. Understanding the Box Model</h2>
+
+        <div class="box">
+
+            <div class="content">
+                CONTENT AREA
+            </div>
+
+        </div>
+
+        <p><b>Yellow:</b> Content</p>
+        <p><b>Light Blue:</b> Padding</p>
+        <p><b>Blue Border:</b> Border</p>
+        <p><b>Outside Space:</b> Margin</p>
+
+    </div>
+
+
+    <div class="main-container">
+
+        <h2>2. Box Sizing Comparison</h2>
+
+        <div class="sizing-container">
+
+            <div class="sizing-box content-box">
+                <h3>Content Box</h3>
+                <p>Width: 200px</p>
+                <p>Padding: 20px</p>
+                <p>Border: 10px</p>
+            </div>
+
+            <div class="sizing-box border-box">
+                <h3>Border Box</h3>
+                <p>Width: 200px</p>
+                <p>Padding: 20px</p>
+                <p>Border: 10px</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

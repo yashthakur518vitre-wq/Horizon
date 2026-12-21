@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Demonstration</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* 2. Element Selector */
+        body {
+            background-color: #f0f4f8;
+            padding: 20px;
+        }
+
+        /* 3. ID Selector */
+        #main-title {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* 4. Class Selector */
+        .highlight {
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        /* 5. Grouping Selector */
+        h2, h3, p {
+            margin-bottom: 12px;
+        }
+
+        /* 6. Descendant Selector */
+        .container p {
+            color: green;
+        }
+
+        /* 7. Child Selector */
+        .container > p {
+            color: aquamarine;
+            font-weight: bold;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: red;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ h3 {
+            color: purple;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* 11. Pseudo-class Selector */
+
+        /* Hover */
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        /* Focus */
+        input:focus {
+            outline: 3px solid orange;
+        }
+
+        /* First Child */
+        li:first-child {
+            color: red;
+        }
+
+        /* Last Child */
+        li:last-child {
+            color: blue;
+        }
+
+        /* 12. Pseudo-element Selector */
+
+        /* First Letter */
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        /* After */
+        .description::after {
+            content: " - End of Description";
+            color: gray;
+        }
+
+        /* 13. Multiple Class Selector */
+        .box.special {
+            background-color: lightblue;
+            border: 2px solid blue;
+        }
+
+        .box {
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="main-title">CSS Selectors Demonstration</h1>
+
+    <hr>
+
+    <h2>1. Basic Selectors</h2>
+
+    <p>This is an example of an element selector.</p>
+
+    <p class="highlight">
+        This paragraph uses a class selector.
+    </p>
+
+    <h3>Grouping Selector Example</h3>
+    <p>h2, h3 and p share common styling.</p>
+
+    <hr>
+
+    <h2>2. Descendant and Child Selectors</h2>
+
+    <div class="container">
+
+        <p>This is a direct child paragraph.</p>
+
+        <section>
+            <p>This is a nested paragraph.</p>
+        </section>
+
+    </div>
+
+    <hr>
+
+    <h2>3. Sibling Selectors</h2>
+
+    <p>This paragraph is immediately after h2.</p>
+
+    <h3>This heading is a general sibling.</h3>
+    <h3>This is another general sibling.</h3>
+
+    <hr>
+
+    <h2>4. Attribute Selector</h2>
+
+    <label>Enter your name:</label>
+    <input type="text" placeholder="Your Name">
+
+    <hr>
+
+    <h2>5. Pseudo-class Selectors</h2>
+
+    <button>Hover Over Me</button>
+
+    <br><br>
+
+    <input type="text" placeholder="Click here to focus">
+
+    <h3>List Example</h3>
+
+    <ul>
+        <li>First Item</li>
+        <li>Second Item</li>
+        <li>Third Item</li>
+    </ul>
+
+    <hr>
+
+    <h2>6. Pseudo-element Selectors</h2>
+
+    <p class="description">
+        This paragraph demonstrates the first-letter and after pseudo-elements.
+    </p>
+
+    <hr>
+
+    <h2>7. Multiple Class Selector</h2>
+
+    <div class="box">
+        Normal Box
+    </div>
+
+    <div class="box special">
+        Special Box (Uses Two Classes)
+    </div>
+
+</body>
+</html>

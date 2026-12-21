@@ -1,0 +1,70 @@
+/* Universal Selector --> sabpe yhe wale rules lagega */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Block-Level Element */
+/* **The Rules of a Block-Level Element:**
+
+    1. **Always Starts on a New Line:** A block element will not sit next to other elements on the same line.
+         It forces a line break before and after itself.
+    2. **Takes Up the Full Width Available:** By default, a block element's box will stretch horizontally to
+         fill the entire width of its parent container.
+         You can see this if you give it a background color.
+    3. **Respects width and height:** You can explicitly set the width and height properties on a block-level element.
+    4. **Respects Top and Bottom margin and padding:** You can push a block element up or down with margin-top and margin-bottom. */
+/* Inline-Level Elements 
+**The Rules of an Inline-Level Element:**
+
+    1. **Does NOT Start on a New Line:** An inline element will sit happily next to other inline elements (or text) on the same line,
+         as long as there is space.
+    2. **Takes Up Only as Much Width as Necessary:** Its box is only as wide as the content inside it. It does not stretch to fill the parent.
+    3. **Does NOT Respect width and height:** You **cannot** set a width or height on an inline element. The properties will be ignored.
+    4. **Partially Respects margin and padding:** You can apply padding-left, padding-right, margin-left, and margin-right.
+         However, margin-top and margin-bottom will be **ignored**. An inline element cannot be pushed up or down.
+         but you can see it visually when you colored it*/
+
+h1 {
+    background-color: aqua;
+    height: 300px;
+    width: 300px;
+    border: 10px solid orange;
+    padding: 20px;
+    box-sizing: content-box;
+    /* yeh sirf content wale ka hi size hai */
+    /* padding: 40px;
+    margin: 20px; */
+    /* display: inline; */
+    /* display: inline-block; */
+
+}
+
+h2 {
+    background-color: brown;
+    /* display: inline; */
+    height: 300px;
+    width: 300px;
+    border: 10px solid orange;
+    padding: 20px;
+    box-sizing: border-box;
+    /* yeh pura box ki define karenga */
+    /* display: inline-block; */
+}
+
+span {
+    /* padding && margin --> only horizontal are respected */
+    background-color: pink;
+    height: 200px;
+    width: 300px;
+    /* padding: 20px;
+    margin: 20px; */
+    margin-bottom: 150px;
+    /* padding-top: 50px;
+    padding-bottom: 50px; */
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-left: 20px;
+    display: block;
+
+}

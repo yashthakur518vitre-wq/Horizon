@@ -1,0 +1,65 @@
+/* Tag Element Selector */
+/* h1{
+    background-color: pink;
+    font-size: 60px;
+}
+ul{
+    background-color: aquamarine;
+} */
+
+/* ID Selector --> # Base Selector  */
+/* #first{
+    background-color: blue;
+}
+#second{
+    background-color: pink;
+} */
+
+/* Class Selector -->  */
+/* .third{
+    background-color: green;
+}
+.fourth{
+    background-color: rgb(105, 213, 213);
+} */
+
+/* Group Based  Selection */
+/* h1, .fourth, #first{
+    background-color: rgb(115, 182, 160);
+} */
+
+/* Font  */
+/* h1{
+    font-size: 80px;
+    
+}
+ul{
+    font-size: 16px;
+
+}
+li{
+    font-size: 1em;
+
+} */
+/* html{
+    font-size:2px;
+}
+.fourth{
+    font-size:20rem;
+    
+} */
+
+/* Font Family */
+h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   /* Fallback mechanism --> yeh nhi toh dusra  */
+   font-weight: 300;
+   /* font-weight : 100-->900 */
+}
+ul{
+    /* font-style: italic; */
+     font-family: "Edu VIC WA NT Hand", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
