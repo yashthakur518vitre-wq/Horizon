@@ -95,7 +95,36 @@
 // why these inconsistencies because js is currently used in so many website so due to which it is just so
 // and we change it then many websites will began to collapse 
 
+// TimeStamp
+// const now = Date.now();
+// const date = new Date(1797864414486);
+// const date = new Date(0);
+// console.log(now); // time in millisecond--> 1797864414486 : TimeStamp --> yeh har jagah same hota hai
+// console.log(date.toString()); // 1797864414486
+
 const now = Date.now();
+const date = new Date(now);
+console.log(date);
+console.log(now);
+
+// UTC format is easy for the comparison 
+// why in millisecond --> well it is easy to compare 
+
+// - (ms result) --> will give us time before 1970 --> peeche jayenge
+// browser automatically converts utc time into local time
+// -->  vscode --> tuc wala dikhayenga but 
+// -->  browser --> aapko local time dikhayenga 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
