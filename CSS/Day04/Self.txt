@@ -1,0 +1,43 @@
+1.Flexbox --> 1D styling layout in CSS
+
+2. Parent- Child Relation
+
+3. Parent --> Flex Container
+
+4. Child --> Flex Item
+
+5. -->if no height is declared in div
+ , then div will take height according to content present inside him 
+
+6. --> parent decide karenga ki uske bacche kaise arrange honge 
+
+7. flex direction: (by defalut row hoti hai)
+    --> yeh yeh bhi decide karenga ki main axis konsi hongi
+
+8. row -->  left to right
+       --> main axis :horizontal
+
+9. row-reverse --> right  to left 
+             --> main axis :horizontal
+
+10.  justify-content: center; --> main axis ke according centre me aaya
+11.  aur bhi  kar sakte hai (justify-content: ) me : start , end , space-around/between/evenly
+
+12. justify content : main axis ke around kaam karta hai
+main axis  decide kun karenga , aapka flex direction 
+align items work around cross axis
+
+13. flex-wrap : by default nowrap
+                use -->  wrap kardo
+
+14. Children ki property
+
+    -->flex-grow --> baachi huisspace hisse  hoteh hai air sabko apna barabar hissa milka hai
+    
+    -->flex-shrink --> by default 1 hotah hai 
+                   -->kitna jaldi shrink honga 
+    -->flex-basis --> ki height ko override kar denga        
+                  --> main axis ke according width bagegi<       
+
+
+
